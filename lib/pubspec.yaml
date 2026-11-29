@@ -1,0 +1,14 @@
+name: mikrotik_pro_app
+description: تطبيق إدارة شبكات مايكروتك
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.2.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
